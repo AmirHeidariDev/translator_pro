@@ -8,6 +8,7 @@ final themeModeProvider = NotifierProvider<ThemeModeNotifier, ThemeMode>(ThemeMo
 class ThemeModeNotifier extends Notifier<ThemeMode> {
   @override
   ThemeMode build() {
+    print(ThemeMode.values);
     _loadSavedTheme();
     return ThemeMode.system;
   }

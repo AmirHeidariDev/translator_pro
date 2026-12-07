@@ -6,14 +6,12 @@ class AppTheme {
   static const Color _primaryIndigo = Color(0xFF1A237E);
 
   static final ThemeData lightTheme = ThemeData(
-    colorScheme: ColorScheme.fromSeed(seedColor: _primaryIndigo),
+    colorScheme: ColorScheme.fromSeed(seedColor: _primaryIndigo, brightness: Brightness.light),
     useMaterial3: true,
-    brightness: Brightness.light,
   );
 
   static final ThemeData darkTheme = ThemeData(
-    colorScheme: ColorScheme.fromSeed(seedColor: _primaryIndigo),
+    colorScheme: ColorScheme.fromSeed(seedColor: _primaryIndigo, brightness: Brightness.dark),
     useMaterial3: true,
-    brightness: Brightness.dark,
   );
 }

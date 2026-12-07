@@ -13,7 +13,11 @@ final GoRouter appRouter = GoRouter(
     GoRoute(
       path: AppRoutes.home,
       name: 'خانه',
-      builder: (context, state) => Scaffold(body: Center(child: Text('home page'))),
+      builder: (context, state) => Scaffold(
+        floatingActionButton: FloatingActionButton(onPressed: () => print('object')),
+        appBar: AppBar(title: Text('data')),
+        body: Center(child: Text('home page')),
+      ),
     ),
 
     GoRoute(
